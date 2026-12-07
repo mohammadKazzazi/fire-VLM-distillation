@@ -29,8 +29,8 @@ else
     export TRANSFORMERS_OFFLINE=0
 fi
 
-JSON_FILE='/home/ubuntu/llava-test/LLaVA-Instruct-150K/teacher_training_data.json'
-IMAGE_FOLDER='/home/ubuntu/llava-test/LLaVA-Instruct-150K'
+JSON_FILE="${JSON_FILE:-/home/ubuntu/llava-test/LLaVA-Instruct-150K/teacher_training_data.json}"
+IMAGE_FOLDER="${IMAGE_FOLDER:-/home/ubuntu/llava-test/LLaVA-Instruct-150K}"
 
 LLM='Qwen/Qwen2.5-7B-Instruct'
 VISION_ENCODER='openai/clip-vit-large-patch14-336'
